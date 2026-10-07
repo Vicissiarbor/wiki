@@ -49,10 +49,10 @@
 			"updatedAt": "2026-10-07"
 		},
 		{
-			"id": "countableStes",
-			"name": "Countable Stes",
+			"id": "countableSets",
+			"name": "Countable Sets",
 			"tags": ["Math","Discrete Math","Definition"],
-			"summary": "definition of countable stes",
+			"summary": "definition of countable sets",
 			"content": "A set that is either finite or has the same cardinality as the set if positive intergers is called *countable*. A set that is not countable is called *uncountable*. When an infinite set $S$ is countable, we denote the carfinality of $S$ by $\\aleph_0$(where $\\aleph$ is aleph, the first letter of the Hebrew alphabet). We write $|S|=\\aleph_0$ and say that $S$ has cardinality \"aleph null.\"",
 			"createdAt": "2026-10-07",
 			"updatedAt": "2026-10-07"
