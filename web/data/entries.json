@@ -2,6 +2,113 @@
 	"version": 1,
 	"entries": [
 		{
+			"id": "HeineCantortheorem",
+			"name": "Heine-Cantor Theorem",
+			"tags": ["Math","Analysis","Theorem"],
+			"content": " Let $a < b$ be real numbers, and let $f : [a,b]\\to R$ be a function which is continuous on $[a,b]$. Then $f$ is also uniformly continuous.\n-Read more:[[Boundedness Theorem]],[[Boundedness Preservation]]",
+			"createdAt": "2026-12-29",
+			"updatedAt": "2026-12-29"
+		},
+		{
+			"id": "Boundednesspreservationunderuniformcontinuity",
+			"name": "Boundedness Preservation under Uniform Continuity",
+			"aliases": ["Boundedness Preservation"],
+			"tags": ["Math","Analysis","Theorem"],
+			"content": "Let $X$ be a subset of $R$, and let $f:X\\to R$ be a uniformly continuous function. Suppose that $E$ is a bounded subset of $X$. Then $f (E)$ is also bounded.\n- Read more: [[Boundedness Theorem]], [[Heine-Cantor Theorem]]",
+			"createdAt": "2026-12-29",
+			"updatedAt": "2026-12-29"
+		},
+		{
+			"id": "BoundednessTheorem",
+			"name": "Boundedness Theorem",
+			"tags": ["Math","Analysis","Theorem"],
+			"content": "Let $a<b$ be real numbers, and let $f:[a,b]\\to R$ be a function continuous on $[a,b]$. Then $f$ is a bounded function.\n-Read more:[[Boundedness Preservation under Uniform Continuity]],[[Heine-Cantor Theorem]]",
+			"createdAt": "2026-12-29",
+			"updatedAt": "2026-12-29"
+		},
+		{
+			"id": "leftandrightlimits",
+			"name": "Left and Right Limits",
+			"aliases": ["left limit", "right limit"],
+			"tags": ["Math","Analysis","Definition"],
+			"summary": "definition of left and right limits",
+			"content": "Let $X$ be a subset of $R$, $f:X\\to R$ be a function, and let $x_0$ be a real number. If $x_0$ is an [[adherent point]] of $X \\cap (x_0, \\infty)$, then we define the *[[right limit]]* $f(x_0+)$ of $f$ at $x_0$ by the formula:$$f(x_0+) := \\lim_{x\\to x_0;x\\in X\\cap(x_0,\\infty)}f(x),$$provided of course that this limit exises.\nSimilarlt, if $x_0$ is an [[adherent point]] of $X \\cap (-\\infty, x_0)$, then we define the *[[left limit]]* $f(x_0-)$ of $f$ at $x_0$ by the formula:$$f(x_0-) := \\lim_{x\\to x_0;x\\in X\\cap(-\\infty, x_0)}f(x),$$again provided that the limit exists. ",
+			"createdAt": "2026-12-23",
+			"updatedAt": "2026-12-23"
+		},
+		{
+			"id": "heineboreltheorem",
+			"name": "Heine-Borel theorem",
+			"tags": ["Math","Analysis","Theorem"],
+			"content": "Let $X$ be a subset of $R$. Then the following two statements are equivalent:\n(a) $X$ is [[closed]] and [[bounded]].\n(b) Given any sequence $(a_n)^{\\infty}_{n=0}$ of real numbers which takes values in $X$ (i.e., $a_n\\in X$ for all $n$), there exists a subsequence $(a_{n_j})^{\\infty}_{j=0}$ of the original sequence, which converges to some number $L$ in $X$.",
+			"createdAt": "2026-12-23",
+			"updatedAt": "2026-12-23"
+		},
+		{
+			"id": "linearDependenceLemma",
+			"name": "Linear Dependence Lemma",
+			"tags": ["Math","Linear Algebra","Lemma"],
+			"summary": "Given a linearly dependent list of vectors, one of the vectors is in the span of the previous ones.",
+			"content": "Suppose $v_1,...,v_m$ is a [[linearly dependent]] list in $V$. Then there exists $k \\in \\{1,2,...,m\\}$ such that$$v_k \\in \\mathrm{span}(v_1,...,v_{k-1}).$$\nFurthermore, if $k$ satisfies the condition above and the $k^{\\mathrm{th}}$ term is removed from $v_1,...,v_m$, then the [[span]] of the remaining list equals $\\mathrm{span}(v_1,...,v_m)$.",
+			"createdAt": "2026-10-07",
+			"updatedAt": "2026-10-07"
+		},
+		{
+			"id": "linearlyDependent",
+			"name": "Linearly Dependent",
+			"tags": ["Math","Linear Algebra","Definition"],
+			"summary": "definition of linearly dependent",
+			"content": "- A list of vectors in $V$ is called *linearly dependent* if it is not [[linearly independent]].\n- In other words, a list $v_1,...,v_m$ of vectors in $V$ is linearly dependent if there exists $a_1,...,a_m \\in F$, not all $0$, such that $a_1v_1+\\dots+a_mv_m=0$.",
+			"createdAt": "2026-10-07",
+			"updatedAt": "2026-10-07"
+		},
+		{
+			"id": "linearlyIndependent",
+			"name": "Linearly Independent",
+			"tags": ["Math","Linear Algebra","Definition"],
+			"summary": "definition of linearly independent",
+			"content": "- A list $v_1,...,v_m$ of vectors in $V$ is called *linearly independent* if the only choice of $a_1,...,a_m \\in F$ that makes $$a_1v_1+\\dots+a_mv_m=0$$ is $a_1=\\dots=a_m=0$.\n- The empty list $()$ is also declared to be linearly independent.",
+			"createdAt": "2026-10-07",
+			"updatedAt": "2026-10-07"
+		},
+		{
+			"id": "infiniteDimensionalVectorSpace",
+			"name": "Infinite-Dimensional Vector Space",
+			"tags": ["Math","Linear Algebra","Definition"],
+			"summary": "definition of infinite-dimensional vector space",
+			"content": "A vector space is called *infinite-dimensional* if it is not [[finite-dimensional]].",
+			"createdAt": "2026-10-07",
+			"updatedAt": "2026-10-07"
+		},
+		{
+			"id": "degreeOfPolynomial",
+			"name": "Degree of a Polynomial",
+			"tags": ["Math","Linear Algebra","Definition"],
+			"summary": "definition of degree of a polynomial",
+			"content": "- A [[polynomial]] $p \\in \\mathcal{P}(F)$ is said to have *degree m* if there exist scalars $a_0,a_1,...,a_m \\in F$ with $a_m \\neq 0$ such that for every $z\\in F$, we have $$p(z)=a_0+a_1z+\\dots+a_mz^m.$$\n- The polynomial that is identically $0$ is said to have degree $-\\infty$.\n- The degree of a polynomial $p$ is denoted by $\\text{deg}p$.\n- For $m$ a nonnegative inreger, $\\mathcal{P}_m(F)$ denotes the set of all polynomials with coefficients in $F$ and degree at most $m$.",
+			"createdAt": "2026-10-07",
+			"updatedAt": "2026-10-07"
+		},
+		{
+			"id": "polynomial",
+			"name": "Polynomial",
+			"tags": ["Math","Linear Algebra","Definition"],
+			"summary": "definition of polynomial",
+			"content": "- A function $p:F \\rightarrow F$ is called a *polynomail* with coefficients in $F$ if there exit $a_0,...,a_m \\in F$ such that $$p(z)=a_0+a_1z+a_2z^2+\\dots+a_mz^m$$for all $z\\in F$.\n- $\\mathcal{P}(F)$ is the set of all polynomails with coefficients in $F$.",
+			"createdAt": "2026-10-07",
+			"updatedAt": "2026-10-07"
+		},
+		{
+			"id": "finiteDimensionalVectorSpace",
+			"name": "Finite-Dimensional Vector Space",
+			"aliases":"finite-dimensional",
+			"tags": ["Math","Linear Algebra","Definition"],
+			"summary": "definition of finite-dimensional vector space",
+			"content": "A vector space is called *finite-dimensional* if some [[list]] of vectors in it spans the space.\n> Recall that by definition every [[list]] has finite length.",
+			"createdAt": "2026-10-07",
+			"updatedAt": "2026-10-07"
+		},
+		{
 			"id": "onetooneCorrespondece",
 			"name": "One-to-one Correspondece",
 			"aliases":"bijection",
